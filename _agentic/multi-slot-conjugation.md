@@ -13,6 +13,8 @@ author: Yuxuan Zhang
 
 <p style="margin:0 0 1.6rem;font-size:.92rem"><a href="{{ '/assets/pdf/agentic/multi-slot-conjugation.pdf' | relative_url }}">Full version (PDF, 7 pp)</a></p>
 
+[December follow-up: exact finite-query costs and the three-query qutrit-output theorem]({{ '/agentic-research/adaptive-channel-conjugation/' | relative_url }})
+
 ## Background
 
 Some linear maps on quantum states are useful but not physical — complex conjugation and
