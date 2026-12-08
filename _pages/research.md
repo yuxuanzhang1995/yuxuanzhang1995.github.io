@@ -114,7 +114,6 @@ Full list on the <a href="/publications/">publications</a> page.
 </p>
 
 <div class="newdir" style="margin-top:2rem">
-<strong>Interested in joining?</strong> I am recruiting postdocs, PhD students, visiting researchers,
-and project students. See <a href="{{ '/join/' | relative_url }}">join the group</a> for open
-positions, application timelines, and what to send.
+<strong>Interested in joining?</strong> See <a href="{{ '/join/' | relative_url }}">join the group</a>
+for what's open right now and how to get in touch.
 </div>
