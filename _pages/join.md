@@ -13,8 +13,11 @@ table.jdates th,table.jdates td{text-align:left;padding:.45rem .6rem;border-bott
 table.jdates th{color:var(--global-text-color-light);font-weight:600}
 </style>
 
-**We have funded openings for 2027: two postdocs and at least three PhD students, in Computer
-Science and in Physics.**
+**This year's postdoc and PhD applications are nearly closed. If you're still interested,
+[email me](mailto:zhangyx@comp.nus.edu.sg).**
+
+What's still open is the [industrial PhD programme with BlueQubit]({{ '/industrial-phd/' | relative_url }}),
+with up to three positions. For that one you need to be a Singapore Citizen or Permanent Resident.
 
 The group started at NUS in December 2026. I hold a joint appointment in the
 [School of Computing](https://www.comp.nus.edu.sg/cs/) and the
@@ -39,10 +42,9 @@ DeepMind, NVIDIA and OpenAI have all set up AI research labs in the city.
 
 ## Postdocs
 
-Apply through [Academic Jobs Online](https://academicjobsonline.org/ajo/jobs/32512) by
-**30 November 2026**. We've extended the deadline by two weeks so referees have time to send their
-letters. Review has already started and continues on a rolling basis, and if you've already applied
-there's no need to resubmit. Positions start in 2027, or from December 2026 if you're ready earlier.
+This year's postdoc search is nearly done. The deadline on
+[Academic Jobs Online](https://academicjobsonline.org/ajo/jobs/32512) was 30 November 2026.
+If you're still interested, email me.
 
 If you have your own fellowship, or want to apply for one, I'm happy to host you. These are the
 ones that fit:
@@ -60,6 +62,10 @@ ones that fit:
   DFG Walter Benjamin or JSPS. Get in touch early and we'll work on the proposal together.
 
 ## PhD students
+
+Applications for the August 2027 intake are nearly closed. Physics closed on 15 November, and
+Computer Science closes on 15 December 2026. If you're still interested, email me. The next intake
+is January 2028.
 
 Apply to the NUS PhD programme in Computer Science or in Physics. If you're admitted you're
 funded: the NUS Research Scholarship covers tuition and a monthly stipend, and you ask for it on

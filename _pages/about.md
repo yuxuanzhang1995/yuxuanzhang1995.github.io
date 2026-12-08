@@ -15,7 +15,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
 ---
 <div style="border-left: 3px solid var(--global-theme-color); background: rgba(128,128,128,0.06); padding: 0.55rem 0.9rem; margin-bottom: 1.4rem; border-radius: 3px;">
-<strong>We're hiring:</strong> The group has funded openings for 2027: two postdocs and at least three PhD students, in Computer Science and in Physics. You don't need a quantum background. See <a href="/join/">joining the group</a>, or <a href="mailto:zhangyx@comp.nus.edu.sg">email me</a> a CV and a short note.
+<strong>Openings:</strong> This year's postdoc and PhD applications are nearly closed. If you're still interested, <a href="mailto:zhangyx@comp.nus.edu.sg">email me</a>. The industrial PhD positions below are still open, but you need to be a Singapore Citizen or Permanent Resident.
 </div>
 
 <div style="border-left: 3px solid var(--global-theme-color); background: rgba(128,128,128,0.06); padding: 0.55rem 0.9rem; margin-bottom: 1.4rem; border-radius: 3px;">
