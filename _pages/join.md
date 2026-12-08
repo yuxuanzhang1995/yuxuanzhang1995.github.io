@@ -13,8 +13,8 @@ table.jdates th,table.jdates td{text-align:left;padding:.45rem .6rem;border-bott
 table.jdates th{color:var(--global-text-color-light);font-weight:600}
 </style>
 
-**This year's postdoc and PhD applications are nearly closed. If you're still interested,
-[email me](mailto:zhangyx@comp.nus.edu.sg).**
+**This year's postdoc search is closed. PhD applications are nearly closed, so if you're still
+interested in a PhD, [email me](mailto:zhangyx@comp.nus.edu.sg) soon.**
 
 What's still open is the [industrial PhD programme with BlueQubit]({{ '/industrial-phd/' | relative_url }}),
 with up to three positions. For that one you need to be a Singapore Citizen or Permanent Resident.
@@ -42,11 +42,9 @@ DeepMind, NVIDIA and OpenAI have all set up AI research labs in the city.
 
 ## Postdocs
 
-This year's postdoc search is nearly done. The deadline on
-[Academic Jobs Online](https://academicjobsonline.org/ajo/jobs/32512) was 30 November 2026.
-If you're still interested, email me.
+This year's postdoc search is closed.
 
-If you have your own fellowship, or want to apply for one, I'm happy to host you. These are the
+If you have your own fellowship, or want to apply for one, I'm still happy to host you. These are the
 ones that fit:
 
 - [Schmidt AI in Science Postdoctoral Fellowship](https://www.nus.edu.sg/research/odprt-home/fellowships/eric-and-wendy-schmidt-ai-in-science-postdoctoral-fellowship):
