@@ -8,7 +8,7 @@ middle_name: (Vincent)
 last_name: Zhang
 email: zhangyx@comp.nus.edu.sg
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Hi! You've reached the personal webpage for Yuxuan Zhang.
+  Yuxuan (Vincent) Zhang, Assistant Professor of Computer Science and Physics at the National University of Singapore.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -89,7 +89,7 @@ osf_id: # your OSF ID
 research_gate_profile: # your profile on ResearchGate
 scopus_id: # your profile on Scopus
 blogger_url: # your blogger URL
-work_url: https://cqiqc.physics.utoronto.ca/people/cqiqc-postdoctoral-fellows/yuxuan-zhang/# work page URL
+work_url: https://www.comp.nus.edu.sg/cs/people/zhangyx/ # work page URL
 keybase_username: # your keybase user name
 wikidata_id: # your wikidata id
 wikipedia_id: # your wikipedia id (Case sensitive)

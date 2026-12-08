@@ -1,17 +1,17 @@
 {
   "basics": {
     "name": "Yuxuan (Vincent) Zhang",
-    "label": "Incoming Assistant Professor, National University of Singapore",
+    "label": "Assistant Professor, National University of Singapore",
     "image": "",
     "email": "zhangyx@comp.nus.edu.sg",
     "phone": "",
     "url": "https://yuxuanzhang1995.github.io/",
-    "summary": "A China-born theoretical quantum scientist, enjoyer of classical music, poetry, and nature. From December 2026, Assistant Professor at the National University of Singapore, jointly appointed in Computer Science and Physics, working towards verifiable and practical quantum advantage.",
+    "summary": "A China-born theoretical quantum scientist, enjoyer of classical music, poetry, and nature. Assistant Professor at the National University of Singapore, jointly appointed in Computer Science and Physics, working towards verifiable and practical quantum advantage.",
     "location": {
-      "address": "PH H1 477",
-      "postalCode": "1015",
-      "city": "Lausanne",
-      "countryCode": "Switzerland",
+      "address": "AS6-03-20, School of Computing",
+      "postalCode": "",
+      "city": "Singapore",
+      "countryCode": "Singapore",
       "region": ""
     },
     "profiles": [
@@ -40,13 +40,13 @@
   "work": [
     {
       "name": "National University of Singapore",
-      "position": "Assistant Professor (incoming)",
+      "position": "Assistant Professor",
       "url": "https://www.comp.nus.edu.sg/cs/people/zhangyx/",
       "startDate": "2026-12",
       "endDate": "onwards",
       "summary": "Joint appointment: Department of Computer Science (primary) and Department of Physics.",
       "highlights": [
-        "Starting a group at the interface of quantum information, quantum many-body physics, and AI",
+        "Leading a group at the interface of quantum information, quantum many-body physics, and AI",
         "Recruiting postdocs, PhD students, and visiting researchers"
       ]
     },
@@ -55,7 +55,7 @@
       "position": "Postdoctoral Fellow",
       "url": "https://www.epfl.ch/",
       "startDate": "2025-12",
-      "endDate": "",
+      "endDate": "2026-11",
       "summary": "Host: Dmitry Abanin. Supported by an ERC Consolidator Grant.",
       "highlights": []
     },

@@ -16,7 +16,7 @@ table.jdates th{color:var(--global-text-color-light);font-weight:600}
 **We have funded openings for 2027: two postdocs and at least three PhD students, in Computer
 Science and in Physics.**
 
-I'm starting the group at NUS in December 2026, with a joint appointment in the
+The group started at NUS in December 2026. I hold a joint appointment in the
 [School of Computing](https://www.comp.nus.edu.sg/cs/) and the
 [Department of Physics](https://www.physics.nus.edu.sg/). We work on quantum advantage and where
 classical simulation runs out, on simulating many-body and open quantum systems, and on machine
@@ -87,8 +87,8 @@ and, for computer science, the
 [A\*STAR Computing and Information Science Scholarship](https://nusgs.nus.edu.sg/scholarships/astar-computing-and-information-science-acis-scholarship)
 are separate applications with their own deadlines, shown in the last column above.
 
-You may not be able to pick me as a supervisor on the form yet, because I don't start until
-December. Name me in your research statement and email me, so I know to look for your application.
+If you can't find me in the supervisor list on the form yet, name me in your research statement
+and email me, so I know to look for your application.
 
 Two other routes. If you're a Singapore Citizen or PR, there's EDB's
 [Industrial Postgraduate Programme (IPP)](https://www.comp.nus.edu.sg/programmes/pg/phdcs/industrial/),
@@ -112,7 +112,7 @@ Visiting PhD students register at NUS as non-graduating research students. Unles
 has an exchange agreement with NUS, that means paying a research fee each semester, so include it
 in your funding application. The NUS application goes in at least 12 weeks before you start.
 
-Master's, FYP and UROP students at NUS: once I'm on campus.
+Master's, FYP and UROP students at NUS: just email me.
 
 ## Getting in touch
 
