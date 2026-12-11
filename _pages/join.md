@@ -107,11 +107,6 @@ We have positions for visiting students and researchers. For long-term visits, w
 bring your own funding, for example a scholarship from your home country or a joint-PhD programme.
 If you're applying for one, email me early and I'll write the invitation letter.
 
-Singapore also offers opportunities such as [IRIS@NUS](https://nusgs.nus.edu.sg/irisnus/), a fully
-funded programme that brings undergraduate and master's students to NUS for two to three months.
-For 2027 there are two rounds, May to July and August to October, and applications open on
-15 December 2026. If you'd like to work with me, email me before you apply.
-
 Visiting PhD students register at NUS as non-graduating research students. Unless your university
 has an exchange agreement with NUS, that means paying a research fee each semester, so include it
 in your funding application. The NUS application goes in at least 12 weeks before you start.
