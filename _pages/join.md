@@ -19,6 +19,8 @@ table.jdates th{color:var(--global-text-color-light);font-weight:600}
 .jopen{background:rgba(46,160,67,.14);color:#1a7f37}
 .jclosed{background:rgba(128,128,128,.16);color:var(--global-text-color-light)}
 html[data-theme="dark"] .jopen{color:#56d364}
+article h2{margin-top:2.4rem}
+article h3{font-size:1.2rem;font-weight:600;margin-top:1.6rem}
 </style>
 
 **This year's postdoc and PhD positions are closed. Two things are still open: the industrial PhD
