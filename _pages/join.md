@@ -18,23 +18,35 @@ table.jdates th{color:var(--global-text-color-light);font-weight:600}
 .jpill{flex:none;font-size:.78rem;font-weight:600;padding:.15rem .65rem;border-radius:999px;white-space:nowrap}
 .jopen{background:rgba(46,160,67,.14);color:#1a7f37}
 .jclosed{background:rgba(128,128,128,.16);color:var(--global-text-color-light)}
+.jsoon{background:rgba(210,153,34,.18);color:#9a6700}
+html[data-theme="dark"] .jsoon{color:#e3b341}
 html[data-theme="dark"] .jopen{color:#56d364}
 article h2{margin-top:2.4rem}
 article h3{font-size:1.2rem;font-weight:600;margin-top:1.6rem}
 </style>
 
-**This year's postdoc and PhD positions are closed. Two things are still open: the industrial PhD
-positions with BlueQubit, and visits with your own funding.**
+**This year's postdoc search is closed. PhD applications for August 2027 close on 15 December 2026.
+The industrial PhD positions with BlueQubit and visits with your own funding stay open.**
 
 <div class="jstatus">
 <div class="jrow"><div class="jwhat"><a href="#ipp">Industrial PhD with BlueQubit</a><span class="jnote">Up to three positions. Singapore Citizens and Permanent Residents only.</span></div><span class="jpill jopen">Open</span></div>
 <div class="jrow"><div class="jwhat"><a href="#visitors">Visiting students and researchers</a><span class="jnote">If you bring your own funding.</span></div><span class="jpill jopen">Open</span></div>
 <div class="jrow"><div class="jwhat"><a href="#nus">Project students already at NUS</a><span class="jnote">Master's, FYP and UROP.</span></div><span class="jpill jopen">Open</span></div>
-<div class="jrow"><div class="jwhat"><a href="#phd">PhD students</a><span class="jnote">Next intake is January 2028.</span></div><span class="jpill jclosed">Closed for 2027</span></div>
+<div class="jrow"><div class="jwhat"><a href="#phd">PhD students</a><span class="jnote" id="phd-note">August 2027 intake, through Computer Science. The intake after that is January 2028.</span></div><span class="jpill jsoon" id="phd-pill">Closing soon: 15 Dec</span></div>
 <div class="jrow"><div class="jwhat">Postdocs</div><span class="jpill jclosed">Closed for 2027</span></div>
 </div>
 
 <p style="font-size:.9rem;color:var(--global-text-color-light);margin-top:-1.2rem">As of December 2026.</p>
+
+<script>
+/* after the 15 December 2026 deadline (Singapore time) the PhD row shows as closed */
+(function(){
+  if (Date.now() <= Date.parse('2026-12-15T23:59:59+08:00')) return;
+  var p=document.getElementById('phd-pill'), n=document.getElementById('phd-note');
+  if (p) { p.textContent='Closed for 2027'; p.className='jpill jclosed'; }
+  if (n) { n.textContent='Next intake is January 2028.'; }
+})();
+</script>
 
 ## What's open
 
@@ -75,11 +87,10 @@ fit:
 
 Master's, FYP and UROP students at NUS: just email me.
 
-## What's closed
+## PhD students {#phd}
 
-This year's postdoc search and PhD applications for the August 2027 intake are closed.
-
-### PhD students: the next intake is January 2028 {#phd}
+Applications for the August 2027 intake close on 15 December 2026, through Computer Science. The
+Physics deadline for that intake has passed. The intake after that is January 2028.
 
 Apply to the NUS PhD programme in Computer Science or in Physics. If you're admitted you're
 funded: the NUS Research Scholarship covers tuition and a monthly stipend, and you ask for it on
@@ -91,11 +102,12 @@ and, in Physics, the
 The [AI Singapore PhD Fellowship](https://nusgs.nus.edu.sg/scholarships/ai-singapore-scholarship)
 works by university nomination, so if your project is AI-heavy, tell me.
 
-The deadlines for January 2028:
+The two departments have different deadlines:
 
 <table class="jdates">
-<tr><th>Physics</th><th>Computer Science</th><th>A*STAR (AGS, ACIS)</th></tr>
-<tr><td>15 May 2027</td><td>15 June 2027</td><td>1 August 2027</td></tr>
+<tr><th>Intake</th><th>Physics</th><th>Computer Science</th><th>A*STAR (AGS, ACIS)</th></tr>
+<tr><td>August 2027</td><td>15 November 2026 (passed)</td><td>15 December 2026</td><td>8 February 2027</td></tr>
+<tr><td>January 2028</td><td>15 May 2027</td><td>15 June 2027</td><td>1 August 2027</td></tr>
 </table>
 
 Scholarships are given out as good applications come in, so apply early rather than on the deadline.
@@ -111,6 +123,10 @@ colleague.
 
 If you can't find me in the supervisor list on the form, name me in your research statement
 and email me, so I know to look for your application.
+
+## What's closed
+
+This year's postdoc search is closed.
 
 ## The group
 
