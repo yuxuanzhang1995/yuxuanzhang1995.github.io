@@ -26,25 +26,29 @@ article h3{font-size:1.2rem;font-weight:600;margin-top:1.6rem}
 </style>
 
 **This year's postdoc search is closed. PhD applications for August 2027 close on 15 December 2026.
-The industrial PhD positions with BlueQubit and visits with your own funding stay open.**
+Still open: the industrial PhD positions with BlueQubit, summer research internships, and visits
+with your own funding.**
 
 <div class="jstatus">
 <div class="jrow"><div class="jwhat"><a href="#ipp">Industrial PhD with BlueQubit</a><span class="jnote">Up to three positions. Singapore Citizens and Permanent Residents only.</span></div><span class="jpill jopen">Open</span></div>
+<div class="jrow"><div class="jwhat"><a href="#sri">Summer research internship</a><span class="jnote" data-after="Applications for summer 2027 have closed.">Ten weeks from May 2027, funded by the School of Computing. Apply by 15 January 2027.</span></div><span class="jpill jopen" data-closes="2027-01-15T23:59:59+08:00">Open</span></div>
 <div class="jrow"><div class="jwhat"><a href="#visitors">Visiting students and researchers</a><span class="jnote">If you bring your own funding.</span></div><span class="jpill jopen">Open</span></div>
 <div class="jrow"><div class="jwhat"><a href="#nus">Project students already at NUS</a><span class="jnote">Master's, FYP and UROP.</span></div><span class="jpill jopen">Open</span></div>
-<div class="jrow"><div class="jwhat"><a href="#phd">PhD students</a><span class="jnote" id="phd-note">August 2027 intake, through Computer Science. The intake after that is January 2028.</span></div><span class="jpill jsoon" id="phd-pill">Closing soon: 15 Dec</span></div>
+<div class="jrow"><div class="jwhat"><a href="#phd">PhD students</a><span class="jnote" data-after="Next intake is January 2028.">August 2027 intake, through Computer Science. The intake after that is January 2028.</span></div><span class="jpill jsoon" data-closes="2026-12-15T23:59:59+08:00">Closing soon: 15 Dec</span></div>
 <div class="jrow"><div class="jwhat">Postdocs</div><span class="jpill jclosed">Closed for 2027</span></div>
 </div>
 
 <p style="font-size:.9rem;color:var(--global-text-color-light);margin-top:-1.2rem">As of December 2026.</p>
 
 <script>
-/* after the 15 December 2026 deadline (Singapore time) the PhD row shows as closed */
+/* once a row's deadline (Singapore time) has passed, show it as closed */
 (function(){
-  if (Date.now() <= Date.parse('2026-12-15T23:59:59+08:00')) return;
-  var p=document.getElementById('phd-pill'), n=document.getElementById('phd-note');
-  if (p) { p.textContent='Closed for 2027'; p.className='jpill jclosed'; }
-  if (n) { n.textContent='Next intake is January 2028.'; }
+  document.querySelectorAll('.jpill[data-closes]').forEach(function(p){
+    if (Date.now() <= Date.parse(p.getAttribute('data-closes'))) return;
+    p.textContent='Closed for 2027'; p.className='jpill jclosed';
+    var n=p.parentNode.querySelector('.jnote[data-after]');
+    if (n) n.textContent=n.getAttribute('data-after');
+  });
 })();
 </script>
 
@@ -57,6 +61,19 @@ We have up to three PhD positions under EDB's
 joint with [BlueQubit](https://www.bluequbit.io/). You're enrolled in the NUS PhD programme and
 employed by BlueQubit at the same time. The programme is open to Singapore Citizens and Permanent
 Residents only. [Details and how to apply]({{ '/industrial-phd/' | relative_url }}).
+
+### Summer research internship {#sri}
+
+The School of Computing runs a
+[Summer Research Internship](https://www.comp.nus.edu.sg/programmes/pg/events/res-internship/):
+ten weeks at NUS starting in May 2027, with a scholarship of S$500 a week, S$5,000 in total. It's
+open to students from all countries. You arrange your own accommodation.
+
+The deadline is 15 January 2027. Interviews are held as applications come in, so apply early. If
+you'd like to work with me, name me as your preferred advisor on the form and email me, so I know
+to look for your application. The school does the matching, so it isn't guaranteed.
+
+It's also a good way to try out the group before applying for a PhD.
 
 ### Visitors with their own funding {#visitors}
 

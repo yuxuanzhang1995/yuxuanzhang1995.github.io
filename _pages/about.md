@@ -15,7 +15,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
 ---
 <div style="border-left: 3px solid var(--global-theme-color); background: rgba(128,128,128,0.06); padding: 0.55rem 0.9rem; margin-bottom: 1.4rem; border-radius: 3px;">
-<strong>Openings:</strong> This year's postdoc search is closed. PhD applications for August 2027 close on 15 December 2026. The industrial PhD positions below, for Singapore Citizens and Permanent Residents, and visits with your own funding stay open. See <a href="/join/">join us</a>.
+<strong>Openings:</strong> This year's postdoc search is closed. PhD applications for August 2027 close on 15 December 2026. Still open: the industrial PhD positions below, for Singapore Citizens and Permanent Residents; the School of Computing's summer research internship (apply by 15 January 2027); and visits with your own funding. See <a href="/join/">join us</a>.
 </div>
 
 <div style="border-left: 3px solid var(--global-theme-color); background: rgba(128,128,128,0.06); padding: 0.55rem 0.9rem; margin-bottom: 1.4rem; border-radius: 3px;">
