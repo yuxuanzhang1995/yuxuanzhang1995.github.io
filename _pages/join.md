@@ -170,7 +170,7 @@ DeepMind, NVIDIA and OpenAI have all set up AI research labs in the city.
 
 ## Getting in touch
 
-Email me at [zhangyx@comp.nus.edu.sg](mailto:zhangyx@comp.nus.edu.sg) with your CV and a paragraph
+Email me at [quantum.zhang@nus.edu.sg](mailto:quantum.zhang@nus.edu.sg) with your CV and a paragraph
 on what you'd like to work on. A specific reaction to one of our papers tells me much more than
 general interest. If you're applying for a PhD, say when and which scholarship. I read everything,
 though replies can be slow.

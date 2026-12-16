@@ -12,7 +12,7 @@ Yuxuan Zhang · 14 December 2026 · Version 1.1
 
 Department of Computer Science, National University of Singapore, Singapore<br>
 Department of Physics, National University of Singapore, Singapore<br>
-[zhangyx@comp.nus.edu.sg](mailto:zhangyx@comp.nus.edu.sg)
+[quantum.zhang@nus.edu.sg](mailto:quantum.zhang@nus.edu.sg)
 
 [Manuscript (PDF)]({{ '/assets/pdf/agentic/thermal-peps-square-lattice-v1.1.pdf' | relative_url }}) · [Source, exact check and review (ZIP)]({{ '/assets/code/agentic/thermal-peps-square-lattice-v1.1.zip' | relative_url }})
 

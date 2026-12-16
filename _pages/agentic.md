@@ -73,7 +73,7 @@ a coauthor. Whoever sets the problem has done half the work, and I would rather 
 the people who posed them than about them. Write to me.</p>
 <p style="margin:0">And if you think one of these is wrong, I would like to know — that is rather the
 point of putting them somewhere public instead of on arXiv.
-<a href="mailto:zhangyx@comp.nus.edu.sg">zhangyx@comp.nus.edu.sg</a></p>
+<a href="mailto:quantum.zhang@nus.edu.sg">quantum.zhang@nus.edu.sg</a></p>
 </div>
 
 ## Log

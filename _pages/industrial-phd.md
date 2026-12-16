@@ -64,7 +64,7 @@ Citizen or PR, please see the other PhD routes on the [join us]({{ '/join/' | re
 ## How to apply
 
 Please email your CV, transcripts and a short description of your research interests to
-[zhangyx@comp.nus.edu.sg](mailto:zhangyx@comp.nus.edu.sg).
+[quantum.zhang@nus.edu.sg](mailto:quantum.zhang@nus.edu.sg).
 
 Requirements: a degree in computer science, physics, mathematics or a related field, good
 programming skills (Python or C++), and the School's
