@@ -127,11 +127,16 @@ The deadlines for January 2028:
 
 Scholarships are given out as good applications come in, so apply early rather than on the deadline.
 
-A\*STAR also funds PhDs at NUS, for international students as well as Singaporeans. The
+A\*STAR also funds PhDs at NUS. The
 [A\*STAR Graduate Scholarship](https://nusgs.nus.edu.sg/scholarships/astar-graduate-scholarship)
 and, for computer science, the
 [A\*STAR Computing and Information Science Scholarship](https://nusgs.nus.edu.sg/scholarships/astar-computing-and-information-science-acis-scholarship)
-are separate applications with their own deadlines, shown in the last column above. The
+are separate applications with their own deadline, shown in the last column above. You still apply
+to NUS for admission at the same time, and you need a co-supervisor at an A\*STAR research
+institute. International students can apply only if they have, or are finishing, a degree from one
+of Singapore's autonomous universities.
+
+The
 [National Quantum Scholarships Scheme](https://www.cqt.sg/students/national-quantum-scholarships-scheme/)
 funds quantum PhDs too. It needs a CQT supervisor, and I'm happy to co-supervise with a CQT
 colleague.
