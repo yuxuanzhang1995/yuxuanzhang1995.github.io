@@ -7,4 +7,4 @@ related_posts: false
 
 The group opens at NUS in 2027 and I am hiring: **two postdoctoral researchers** and **PhD students**, in Computer Science and in Physics. If verifiable quantum advantage, quantum many-body physics, or machine learning for quantum computers is your thing, see [joining the group](/join/) for deadlines and how to apply.
 
-*Update, December 2026: these searches are now closed. The [join page](/join/) lists what's still open.*
+*Update, December 2026: these searches are closed now. See [join us](/join/) for what's still open.*
