@@ -1,9 +1,10 @@
 ---
 layout: page
-title: Polynomial-time local-unitary equivalence of graph states
-description: A complete edge-change space connects incidence compression to the graph-state LU decision problem.
-date: 2026-09-22
-last_revised: 2026-09-23
+title: Local-unitary equivalence of graph states and the cost of non-Clifford control
+description: Given a set of qubits with non-Clifford control, we can test in polynomial time whether it suffices. Finding a smallest such set is NP-hard.
+date: 2026-12-29
+original_date: 2026-09-22
+last_revised: 2026-12-29
 status: proof candidate
 pdf: graph-lu-polynomial.pdf
 target: QIQCOP problem op_66affd4b198fd445
@@ -12,66 +13,39 @@ archive_doi: 10.5281/zenodo.22969546
 archive_pdf: https://zenodo.org/records/22969546/files/graph-lu-polynomial.pdf
 ---
 
-**Yuxuan Zhang** · 22 September 2026
+**Yuxuan Zhang** · Extended manuscript · 29 December 2026
 
-<p style="margin:0 0 1.6rem;font-size:.92rem"><a href="{{ '/assets/pdf/agentic/graph-lu-polynomial.pdf' | relative_url }}">Manuscript (PDF)</a> &middot; <a href="{{ '/assets/code/agentic/graph-lu-polynomial-source.zip' | relative_url }}">Source and exact checks (ZIP)</a> &middot; <a href="https://github.com/Naixu-Guo/quantum-open-problems/issues/97">QIQC submission</a></p>
+[Manuscript (PDF, 49 pages)]({{ '/assets/pdf/agentic/graph-lu-polynomial.pdf' | relative_url }}) · [LaTeX and checks (ZIP)]({{ '/assets/code/agentic/graph-lu-polynomial-source.zip' | relative_url }}) · [Computations only (ZIP)]({{ '/assets/code/agentic/graph-lu-computations.zip' | relative_url }})
 
-**Archival source:** [Manuscript PDF on Zenodo](https://zenodo.org/records/22969546/files/graph-lu-polynomial.pdf), preserved in [*Agentic Proofs for QIQC: Collected Manuscripts*, version 1.0](https://doi.org/10.5281/zenodo.22969546) (26 September 2026).
+Suppose a source has already sent one qubit to each of several laboratories. The experiment calls for a different graph state. Can the laboratories make the change just by rotating the qubits they hold?
 
-Can two graph states be transformed into one another by changing the basis of each qubit separately? The states are specified by finite graphs, but the allowed transformations range over arbitrary single-qubit unitaries. [Claudet and Perdrix](https://doi.org/10.4230/LIPIcs.ICALP.2025.59) gave an exact quasipolynomial-time algorithm. This manuscript proposes a polynomial-time replacement for its expensive incidence computation.
+In both examples below, the six open circles start with no edges between them. We want to add all fifteen edges. In the star, a quarter turn at the hub and a reverse quarter turn at each leaf do the job. All seven gates are Clifford gates.
 
-**The result is a proof candidate; independent expert review and priority verification are pending.**
+<figure style="margin:1.5rem auto;max-width:50rem">
+<a href="{{ '/assets/pdf/agentic/graph-lu-polynomial.pdf' | relative_url }}#page=2"><img src="{{ '/assets/img/agentic/graph-lu-conversions.png' | relative_url }}" width="1372" height="862" style="display:block;width:100%;height:auto;background:white" alt="A seven-qubit star becomes a complete graph using Clifford gates. Joining the six inner vertices of a 27-qubit graph requires non-Clifford rotations at every site."></a>
+<figcaption style="margin-top:.6rem;font-size:.92em">Figure 1. The blue qubits rotate about X and the open circles about Z. Both conversions leave every qubit in its original laboratory.</figcaption>
+</figure>
 
-## Local-unitary equivalence
+Try the same operation at each outer vertex in the lower graph and every new edge disappears. Each pair shares ten outer neighbours, so each edge flips ten times. [Tsimakuridze and Gühne](https://arxiv.org/abs/1611.06938) found the rotations shown in the figure. Could even one laboratory get by with Clifford gates alone? Lemma 6.2 shows that all 27 need non-Clifford control.
 
-For graphs $$G,H$$ on the same labelled set of $$n$$ vertices, the decision problem asks whether
+## Which laboratories need the extra control?
 
-$$
-|H\rangle=e^{i\phi}\left(\bigotimes_{v=1}^{n}U_v\right)|G\rangle
-$$
+Now join three copies of the lower graph using 18 more qubits. This time the target differs by just **one edge**. The minimum is still 27, but any one of the three blocks will do. No single laboratory is indispensable.
 
-for single-qubit unitaries $$U_v$$ and a global phase $$\phi$$. The input is the two adjacency matrices. Equality is exact, and vertex labels stay fixed. This is the [QIQCOP problem](https://qiqc-op.com/problem/op_66affd4b198fd445/) addressed here.
+The [99-qubit example (JSON)]({{ '/assets/code/agentic/graph-lu-example99.json' | relative_url }}) gives both graphs and four exact conversions. One uses non-Clifford gates at 81 sites. The other three use disjoint sets of 27 sites each.
 
-The local-Clifford version already has a polynomial-time algorithm: its graph operations are ordinary local complementations. Arbitrary local unitaries give a larger equivalence relation. Claudet and Perdrix handle the additional freedom by first putting the graphs into a common standard form. A surviving pair can then be related by one generalized complementation on an independent set $$X$$, followed by ordinary complementations on a separate set $$W$$.
+For any prescribed set of laboratories, we can decide in polynomial time whether it suffices and, if so, construct the gates. Allow the experimenter to choose up to **K** laboratories and the decision problem becomes NP-complete. This holds even for connected graphs of maximum degree 19 that differ by one edge, with a working conversion supplied. The cost counts qubits whose local gate is non-Clifford.
 
-This reduces the task to understanding the generalized operation. Its input is a vector of multiplicities on $$X$$. Only vectors satisfying certain common-neighbor congruences are valid. Each valid vector determines which edges the operation toggles.
+The rotations also tell us how to verify a target. For the lower pair, rotating the measurement axes carries the two-setting test of the bipartite source over to the target, preserving its ideal spectral gap of one half.
 
-## Admissible edge changes
+## How the algorithm developed
 
-Let $$\Sigma$$ be the set of valid multiplicity vectors, and let $$f(s)$$ record the edges toggled by $$s$$. The set
+The [original question](https://qiqc-op.com/problem/op_66affd4b198fd445/) allows arbitrary single-qubit unitaries and keeps the labels fixed. The algorithm of [Claudet and Perdrix](https://doi.org/10.4230/LIPIcs.ICALP.2025.59) tests constraints on subsets of vertices. The key observation is that rows for pairs and triples generate all the higher-order constraints by a simple linear operation. We can keep a small generating set throughout.
 
-$$
-\Omega=f(\Sigma)
-$$
+The [first arXiv version](https://arxiv.org/abs/2610.00527v1), submitted on 30 September 2026, gave the polynomial-time test, exact gate construction and a count of the local Clifford classes in an orbit. [Wang](https://arxiv.org/abs/2612.11944) subsequently accelerated unrestricted conversion, using the weighted closure and [generating the triples from compressed pair rows](https://arxiv.org/pdf/2612.11944#page=32). This website edition adds the results on prescribed sites and minimum cost.
 
-is a binary vector space. The graph reduction needs a basis of this **complete space**, with multiplicities realizing the basis vectors.
+## Checks and earlier versions
 
-A basis suffices because each basis vector can be represented by a group of degree-two auxiliary vertices. Complementing the entire group produces that edge change. Constraints require each group to be used in its entirety or left unused. The constrained local-Clifford algorithm then decides whether some combination of these groups, together with the allowed ordinary operations, reaches the target graph. It makes this decision in polynomial time without enumerating all combinations.
+The computational checks cover 4,351 conversion decisions and 892 patterns of non-Clifford sites. For the 99-qubit example all four conversions were checked on every one of the 262,144 basis strings in the common support after a change of basis. The paper describes the internal checks and the role of AI in the research. The proofs remain open to independent review.
 
-Proposition 2.4 in the manuscript states this input-output relation explicitly. The task left to our construction is therefore precise: compute all of $$\Omega$$ efficiently. The existing algorithm obtains it by writing one incidence constraint for each of many vertex subsets. At the required level $$r=O(\log n)$$, this enumeration produces the quasipolynomial running time.
-
-## Incidence compression
-
-Let $$a_v$$ record the neighbors of a vertex $$v$$ in $$X$$, and let $$a_K$$ be the coordinatewise product of the vectors indexed by a set $$K$$. After expressing every congruence modulo $$2^r$$, its row is $$2a_K$$ for pairs and triples, then $$2^{|K|-2}a_K$$ for larger sets.
-
-These rows are related. Once $$|K|\geq3$$, adding a vertex to $$K$$ applies the fixed map
-
-$$
-T_v(z)=2a_v\odot z.
-$$
-
-Starting with pair and triple rows and closing under these maps generates every required constraint. Both kinds of starting row are necessary: pairs and triples have the same coefficient, whereas applying $$T_v$$ introduces another factor of two.
-
-An integer Hermite basis represents the generated row module with at most $$|X|$$ rows. Its retained entries are bounded by $$2^r$$, and closure stabilizes after at most $$\max\{0,\min(r-2,t-3)\}$$ strict enlargements, where $$t$$ is the number of vertices outside $$X$$. The manuscript proves both the equality of the generated module and the polynomial bit complexity of its computation.
-
-The compressed matrix has exactly the same solutions $$\Sigma$$ as the original congruences. To recover them all, the construction uses an integer lattice to generate the entire kernel over $$\mathbb Z/2^r\mathbb Z$$, including when that kernel is not free. Mapping those generators through $$f$$ and performing binary elimination gives a basis of $$\Omega$$. The corresponding multiplicities are carried through the elimination, so every output basis vector has a witness.
-
-## The decision algorithm
-
-The two parts now fit together. The graph reduction needs the complete edge-change space; the algebraic construction computes it in polynomial time. The final algorithm handles connected components separately, runs the standard-form reduction, computes $$\Omega$$, and invokes the constrained Clifford test. If $$\Omega$$ is zero, a separate branch uses ordinary LC equivalence on the original standard forms. Section 5 combines the correctness statements and the bit-complexity bounds to prove the main theorem.
-
-The theorem concerns worst-case complexity for arbitrary finite simple graphs. The full algorithm has not yet been implemented: the supplied code checks the algebraic construction and a restricted graph-reduction step, while the polynomial minimal-local-set cover and standardization routines remain to be implemented. The auxiliary graphs can also be large, so practical running time requires separate study.
-
-Appendix A supplies the graph-reduction details, Appendix B records the exact computations and their exclusions, Appendix C gives source locators, and Appendix D expands the constrained Clifford test. The checks include the known [27-vertex construction of Tsimakuridze and Gühne](https://arxiv.org/abs/1611.06938), whose states are LU-equivalent but not LC-equivalent; that graph pair and its separation are credited to their work.
-
-The result arose in round 21 of the research campaign. The [frozen proof]({{ '/assets/code/agentic/graph-lu-polynomial-proof.txt' | relative_url }}) and historical review record remain in the source archive. The arguments, code, and manuscript involved substantial AI assistance. [Scientific Agent Skills](https://doi.org/10.48550/arXiv.2609.00065) supplied writing and evidence-tracking guidance. The public submission is [QIQC issue #97](https://github.com/Naixu-Guo/quantum-open-problems/issues/97).
+The work began in round 21. The [original working proof]({{ '/assets/code/agentic/graph-lu-polynomial-proof.txt' | relative_url }}), [September manuscript on Zenodo](https://zenodo.org/records/22969546/files/graph-lu-polynomial.pdf), [September source package](https://raw.githubusercontent.com/yuxuanzhang1995/yuxuanzhang1995.github.io/4ae957e67180e403b4f9bc8a5ad73a4d5da6b8af/assets/code/agentic/graph-lu-polynomial-source.zip) and [QIQC issue #97](https://github.com/Naixu-Guo/quantum-open-problems/issues/97) document that earlier version.

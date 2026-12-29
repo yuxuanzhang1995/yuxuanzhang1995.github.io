@@ -66,6 +66,8 @@ The [26 October 2026 release]({{ '/agentic-research/2026-10-26/' | relative_url 
 
 The [Chernoff manuscript]({{ '/agentic-research/chernoff-two-pass/' | relative_url }}) was expanded to **version 2.0 on 29 October 2026**, by Yuxuan Zhang and Mao-Sheng Li. It adds a faithful qubit separation with an unbounded additive gap, existence of the optimal LOCC exponent, and explicit flagged-state rates. This is a website-only update; the Zenodo collection above retains manuscript v1.0.
 
+The [expanded graph-state paper]({{ '/agentic-research/graph-lu-polynomial/' | relative_url }}) of **29 December 2026** asks which qubits need non-Clifford control. It includes a 99-qubit example with three disjoint optimal choices. The September manuscript remains in the Zenodo collection.
+
 <div class="arbox">
 <p style="margin:0 0 .55rem"><strong>If one of these problems is yours</strong> — and you have looked
 at what our agents did with it and think it holds up — I would warmly invite you to join the paper as
